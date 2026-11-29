@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:36:57.725Z",
+  "generatedAt": "2026-11-29T23:23:20.342Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -865,21 +865,6 @@
       "score": 2
     },
     {
-      "id": "7658309530983419152",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "A nonprofit is using AI to fight hunger. Here's how. Eliza Blank on how The Farmlink Project is using LLMs to move surplus food to families faster, and which parts of the work still need a human. Full episode out now. 🌱",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7658309530983419152?_r=1&u_code=0&region=US&mid=7658309591473621781&preview_pb=0&sharer_language=en&_d=f66cb7c2h8k51b&share_item_id=7658309530983419152&source=h5_t",
-      "thumb": "images/feed/tt-7658309530983419152.jpg",
-      "duration": "",
-      "publishedAt": "2026-07-03T14:32:23.000Z",
-      "views": 222,
-      "likes": 2,
-      "comments": 0,
-      "guestSlug": "eliza-blank",
-      "score": 2
-    },
-    {
       "id": "7630865073111797013",
       "platform": "tiktok",
       "type": "clip",
@@ -908,6 +893,21 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "score": 2
+    },
+    {
+      "id": "7658309530983419152",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "A nonprofit is using AI to fight hunger. Here's how. Eliza Blank on how The Farmlink Project is using LLMs to move surplus food to families faster, and which parts of the work still need a human. Full episode out now. 🌱",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7658309530983419152?_r=1&u_code=0&region=US&mid=7658309591473621781&preview_pb=0&sharer_language=en&_d=f66cb7c2h8k51b&share_item_id=7658309530983419152&source=h5_t",
+      "thumb": "images/feed/tt-7658309530983419152.jpg",
+      "duration": "",
+      "publishedAt": "2026-07-03T14:32:23.000Z",
+      "views": 222,
+      "likes": 2,
+      "comments": 0,
+      "guestSlug": "eliza-blank",
+      "score": 1
     },
     {
       "id": "v5ZquyIrNWU",
