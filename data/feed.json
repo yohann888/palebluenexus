@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:23:20.342Z",
+  "generatedAt": "2026-11-30T04:36:17.220Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -414,21 +414,6 @@
       "score": 4
     },
     {
-      "id": "7659991142372494609",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "The winners aren't companies. They're people... Index funds win because they never sell the winners. But the real outliers aren't the companies, they're the leaders running them. The power law is steeper across people than businesses. Full episode: https://youtu.be/XjHigKgY_78?si=vT6UxnDCRsHqoQDf",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7659991142372494609?_r=1&u_code=0&region=US&mid=7659991202000046869&preview_pb=0&sharer_language=en&_d=f66cb7c2h8k51b&share_item_id=7659991142372494609&source=h5_t",
-      "thumb": "images/feed/tt-7659991142372494609.jpg",
-      "duration": "",
-      "publishedAt": "2026-07-08T03:17:56.000Z",
-      "views": 505,
-      "likes": 2,
-      "comments": 0,
-      "guestSlug": "haren-bhakta",
-      "score": 4
-    },
-    {
       "id": "7650246052779478292",
       "platform": "tiktok",
       "type": "clip",
@@ -442,6 +427,21 @@
       "comments": 1,
       "guestSlug": null,
       "score": 4
+    },
+    {
+      "id": "7659991142372494609",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "The winners aren't companies. They're people... Index funds win because they never sell the winners. But the real outliers aren't the companies, they're the leaders running them. The power law is steeper across people than businesses. Full episode: https://youtu.be/XjHigKgY_78?si=vT6UxnDCRsHqoQDf",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7659991142372494609?_r=1&u_code=0&region=US&mid=7659991202000046869&preview_pb=0&sharer_language=en&_d=f66cb7c2h8k51b&share_item_id=7659991142372494609&source=h5_t",
+      "thumb": "images/feed/tt-7659991142372494609.jpg",
+      "duration": "",
+      "publishedAt": "2026-07-08T03:17:56.000Z",
+      "views": 505,
+      "likes": 2,
+      "comments": 0,
+      "guestSlug": "haren-bhakta",
+      "score": 3
     },
     {
       "id": "7638711028502514961",
