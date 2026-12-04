@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:19:58.027Z",
+  "generatedAt": "2026-12-04T19:56:30.586Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -306,7 +306,7 @@
       "likes": 8,
       "comments": 0,
       "guestSlug": "haren-bhakta",
-      "score": 5
+      "score": 4
     },
     {
       "id": "7662921800166247697",
@@ -835,21 +835,6 @@
       "score": 2
     },
     {
-      "id": "7668393482377104661",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "He says only 1 in 10 founders raise ANYTHING. And if your whole plan is investors, you've already lost. The brutal math nobody shows you on TV.",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7668393482377104661?_r=1&u_code=0&region=US&mid=7668393523451857681&preview_pb=0&sharer_language=en&_d=f66bfgkbg0h739&share_item_id=7668393482377104661&source=h5_t",
-      "thumb": "images/feed/tt-7668393482377104661.jpg",
-      "duration": "",
-      "publishedAt": "2026-07-30T18:43:05.000Z",
-      "views": 188,
-      "likes": 2,
-      "comments": 0,
-      "guestSlug": "vadim-peskov",
-      "score": 2
-    },
-    {
       "id": "7661486204130544914",
       "platform": "tiktok",
       "type": "clip",
@@ -893,6 +878,21 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "score": 2
+    },
+    {
+      "id": "7668393482377104661",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "He says only 1 in 10 founders raise ANYTHING. And if your whole plan is investors, you've already lost. The brutal math nobody shows you on TV.",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7668393482377104661?_r=1&u_code=0&region=US&mid=7668393523451857681&preview_pb=0&sharer_language=en&_d=f66bfgkbg0h739&share_item_id=7668393482377104661&source=h5_t",
+      "thumb": "images/feed/tt-7668393482377104661.jpg",
+      "duration": "",
+      "publishedAt": "2026-07-30T18:43:05.000Z",
+      "views": 188,
+      "likes": 2,
+      "comments": 0,
+      "guestSlug": "vadim-peskov",
+      "score": 1
     },
     {
       "id": "7658309530983419152",
