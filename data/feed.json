@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:44:31.690Z",
+  "generatedAt": "2026-12-06T23:39:58.978Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -34,7 +34,7 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "listens": 400,
-      "score": 90
+      "score": 89
     },
     {
       "id": "DS2-iheW6pI",
@@ -594,21 +594,6 @@
       "score": 3
     },
     {
-      "id": "7679292017691594005",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "Your Bitcoin won’t “move” like you think. Bitcoin activity is shifting from simple transfers to protocol-level movement—here’s how Subfrost frames it. • A huge chunk of BTC exposure isn’t moving as “BTC” • ETFs, perps, and leveraged products change the game • Subfrost locks BTC and routes it as sats • So the contracts see a lighter-weight Bitcoin version (FRBTC-style) Would you rather track on-chain transfers or protocol usage?",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7679292017691594005?_r=1&u_code=0&region=US&mid=7679292062026861332&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7679292017691594005&source=h5_t",
-      "thumb": "images/feed/tt-7679292017691594005.jpg",
-      "duration": "",
-      "publishedAt": "2026-08-29T03:35:02.000Z",
-      "views": 248,
-      "likes": 1,
-      "comments": 0,
-      "guestSlug": null,
-      "score": 3
-    },
-    {
       "id": "7636046824763051271",
       "platform": "tiktok",
       "type": "clip",
@@ -648,21 +633,6 @@
       "duration": "",
       "publishedAt": "2026-08-13T02:20:02.000Z",
       "views": 295,
-      "likes": 0,
-      "comments": 0,
-      "guestSlug": null,
-      "score": 3
-    },
-    {
-      "id": "7675037796507208977",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "He agreed the pain was real. Then he told me it was the wrong thing to focus on.",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7675037796507208977?_r=1&u_code=0&region=US&mid=7675037851934919442&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7675037796507208977&source=h5_t",
-      "thumb": "images/feed/tt-7675037796507208977.jpg",
-      "duration": "",
-      "publishedAt": "2026-08-17T16:26:30.000Z",
-      "views": 278,
       "likes": 0,
       "comments": 0,
       "guestSlug": null,
@@ -712,6 +682,36 @@
       "comments": 0,
       "guestSlug": "jack-couch",
       "score": 3
+    },
+    {
+      "id": "7679292017691594005",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "Your Bitcoin won’t “move” like you think. Bitcoin activity is shifting from simple transfers to protocol-level movement—here’s how Subfrost frames it. • A huge chunk of BTC exposure isn’t moving as “BTC” • ETFs, perps, and leveraged products change the game • Subfrost locks BTC and routes it as sats • So the contracts see a lighter-weight Bitcoin version (FRBTC-style) Would you rather track on-chain transfers or protocol usage?",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7679292017691594005?_r=1&u_code=0&region=US&mid=7679292062026861332&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7679292017691594005&source=h5_t",
+      "thumb": "images/feed/tt-7679292017691594005.jpg",
+      "duration": "",
+      "publishedAt": "2026-08-29T03:35:02.000Z",
+      "views": 248,
+      "likes": 1,
+      "comments": 0,
+      "guestSlug": null,
+      "score": 2
+    },
+    {
+      "id": "7675037796507208977",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "He agreed the pain was real. Then he told me it was the wrong thing to focus on.",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7675037796507208977?_r=1&u_code=0&region=US&mid=7675037851934919442&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7675037796507208977&source=h5_t",
+      "thumb": "images/feed/tt-7675037796507208977.jpg",
+      "duration": "",
+      "publishedAt": "2026-08-17T16:26:30.000Z",
+      "views": 278,
+      "likes": 0,
+      "comments": 0,
+      "guestSlug": null,
+      "score": 2
     },
     {
       "id": "CgWRHHS7A_g",
