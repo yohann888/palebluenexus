@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:15:59.973Z",
+  "generatedAt": "2026-12-09T02:56:28.639Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -624,21 +624,6 @@
       "score": 3
     },
     {
-      "id": "7673335314563484946",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "He builds this stuff for a living and said the honest answer is nobody knows",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7673335314563484946?_r=1&u_code=0&region=US&mid=7673335366951176968&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7673335314563484946&source=h5_t",
-      "thumb": "images/feed/tt-7673335314563484946.jpg",
-      "duration": "",
-      "publishedAt": "2026-08-13T02:20:02.000Z",
-      "views": 295,
-      "likes": 0,
-      "comments": 0,
-      "guestSlug": null,
-      "score": 3
-    },
-    {
       "id": "7668489128450854145",
       "platform": "tiktok",
       "type": "clip",
@@ -682,6 +667,21 @@
       "comments": 0,
       "guestSlug": "jack-couch",
       "score": 3
+    },
+    {
+      "id": "7673335314563484946",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "He builds this stuff for a living and said the honest answer is nobody knows",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7673335314563484946?_r=1&u_code=0&region=US&mid=7673335366951176968&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7673335314563484946&source=h5_t",
+      "thumb": "images/feed/tt-7673335314563484946.jpg",
+      "duration": "",
+      "publishedAt": "2026-08-13T02:20:02.000Z",
+      "views": 295,
+      "likes": 0,
+      "comments": 0,
+      "guestSlug": null,
+      "score": 2
     },
     {
       "id": "7679292017691594005",
