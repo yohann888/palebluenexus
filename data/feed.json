@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:05:51.598Z",
+  "generatedAt": "2026-12-14T02:42:14.720Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -80,7 +80,7 @@
       "likes": 12,
       "comments": 0,
       "guestSlug": "nectarios-economakis",
-      "score": 9
+      "score": 8
     },
     {
       "id": "7634164931818016016",
@@ -204,21 +204,6 @@
       "score": 5
     },
     {
-      "id": "7672478575848705288",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "Everyone can build a webpage now. That's exactly the problem. The floor came up and most founders didn't notice.",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7672478575848705288?_r=1&u_code=0&region=US&mid=7672478620514044690&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7672478575848705288&source=h5_t",
-      "thumb": "images/feed/tt-7672478575848705288.jpg",
-      "duration": "",
-      "publishedAt": "2026-08-10T18:55:21.000Z",
-      "views": 557,
-      "likes": 5,
-      "comments": 0,
-      "guestSlug": "victor-lugli",
-      "score": 5
-    },
-    {
       "id": "7663238759256788225",
       "platform": "tiktok",
       "type": "clip",
@@ -262,6 +247,21 @@
       "comments": 0,
       "guestSlug": "eliza-blank",
       "score": 5
+    },
+    {
+      "id": "7672478575848705288",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "Everyone can build a webpage now. That's exactly the problem. The floor came up and most founders didn't notice.",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7672478575848705288?_r=1&u_code=0&region=US&mid=7672478620514044690&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7672478575848705288&source=h5_t",
+      "thumb": "images/feed/tt-7672478575848705288.jpg",
+      "duration": "",
+      "publishedAt": "2026-08-10T18:55:21.000Z",
+      "views": 557,
+      "likes": 5,
+      "comments": 0,
+      "guestSlug": "victor-lugli",
+      "score": 4
     },
     {
       "id": "7661083700817382676",
