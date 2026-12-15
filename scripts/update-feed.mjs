@@ -2019,6 +2019,7 @@ function promoPageHtml(g, item) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(title)}</title>
+  <meta name="robots" content="noindex, follow" />
   <meta name="description" content="${esc(g.name)}, ${esc(g.role)}. On the Pale Blue Nexus podcast. Share kit and promo card." />
   <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(collapseWs(g.quote || g.bio))}" />
@@ -2177,14 +2178,6 @@ function episodeSitemapBlock(guests) {
   return lines;
 }
 
-function promoSitemapLines(guests) {
-  return guests
-    .filter(isPublicGuest)
-    .map((g) => g.slug)
-    .sort()
-    .map((slug) => `  <url><loc>https://palebluenexus.com/share/guest/${esc(slug)}</loc></url>`);
-}
-
 function updateSitemap(sitemap, guests) {
   const lines = sitemap.replace(/\r\n/g, "\n").split("\n");
   const cleaned = [];
@@ -2200,14 +2193,12 @@ function updateSitemap(sitemap, guests) {
     }
     if (inAutoBlock) continue;
     if (/<loc>https:\/\/palebluenexus\.com\/episodes\/[^/]+\/<\/loc>/.test(line)) continue;
-    if (/<loc>https:\/\/palebluenexus\.com\/share\/guest\/[^<]+<\/loc>/.test(line)) continue;
+    if (/<loc>https:\/\/palebluenexus\.com\/share\/[^<]*<\/loc>/.test(line)) continue;
     cleaned.push(line);
   }
   const indexLine = cleaned.findIndex((line) => line.includes("<loc>https://palebluenexus.com/episodes/</loc>"));
   const insertAt = indexLine >= 0 ? indexLine + 1 : cleaned.length - 1;
   cleaned.splice(insertAt, 0, ...episodeSitemapBlock(guests));
-  const shareLine = cleaned.findIndex((line) => line.includes("<loc>https://palebluenexus.com/share/</loc>"));
-  if (shareLine >= 0) cleaned.splice(shareLine + 1, 0, ...promoSitemapLines(guests));
   return `${cleaned.join("\n").replace(/\n+$/, "")}\n`;
 }
 
