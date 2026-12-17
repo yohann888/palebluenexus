@@ -164,7 +164,7 @@ function episodeInsights(insights = []) {
     .sort((a, b) => a.t - b.t);
 }
 
-function episodeStructuredData(g, { item = null, insights = [], description = derivedEpisodeDescription(g) } = {}) {
+function episodeStructuredData(g, { item = null, insights = [], faqs = [], description = derivedEpisodeDescription(g) } = {}) {
   const metadata = episodeVideoMetadata(g, { description });
   const canonical = `https://palebluenexus.com/episodes/${g.episodeSlug}/`;
   const image = `https://img.youtube.com/vi/${g.youtubeId}/maxresdefault.jpg`;
@@ -237,6 +237,14 @@ function episodeStructuredData(g, { item = null, insights = [], description = de
           { "@type": "ListItem", position: 3, name: g.name, item: canonical },
         ],
       },
+      ...(faqs.length ? [{
+        "@type": "FAQPage",
+        mainEntity: faqs.map(([question, answer]) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: { "@type": "Answer", text: answer },
+        })),
+      }] : []),
     ],
   };
 }
@@ -292,11 +300,12 @@ function updateEpisodeBio(html, g) {
   return html.replace(aboutRe, (_, prefix, suffix) => `${prefix}${bioParagraphsHtml(g.bio)}${suffix}`);
 }
 
-function updateEpisodeSeo(html, g, { item = null, insights = [] } = {}) {
+function updateEpisodeSeo(html, g, { item = null, insights = [], faqs = [] } = {}) {
   html = updateEpisodeBio(html, g);
   const schema = JSON.stringify(episodeStructuredData(g, {
     item,
     insights,
+    faqs,
     description: pageEpisodeDescription(html, g),
   })).replace(/</g, "\\u003c");
   const ld = `<script type="application/ld+json">${schema}</script>`;
@@ -1655,10 +1664,36 @@ async function backfillMissingTranscripts(guests) {
   log(fetched.length ? `fetched transcripts: ${fetched.join(", ")}` : "no new transcripts fetched");
 }
 
-function episodeKitHtml(g, { item, reach = {}, clips = [], insights = [] } = {}) {
+function episodeEditorialHtml(g, { why, topics = [], quotes = [], faqs = [] } = {}) {
+  return [
+    why && `      <div class="ep-editorial">
+        <h2 class="ep-kit-heading">Why this matters</h2>
+        <p>${esc(why)}</p>
+      </div>`,
+    topics.length && `      <div class="ep-editorial">
+        <h2 class="ep-kit-heading">Topics covered</h2>
+        <ul>${topics.map((topic) => `<li>${esc(topic)}</li>`).join("")}</ul>
+      </div>`,
+    quotes.length && `      <div class="ep-editorial">
+        <h2 class="ep-kit-heading">Key quotes</h2>
+${quotes.map(([seconds, topic, quote]) => `        <figure>
+          <blockquote><p>“${esc(quote)}”</p></blockquote>
+          <figcaption><a href="${esc(`https://www.youtube.com/watch?v=${g.youtubeId}&t=${seconds}s`)}">${esc(secToClock(seconds))} — ${esc(topic)}</a></figcaption>
+        </figure>`).join("\n")}
+      </div>`,
+    faqs.length && `      <div class="ep-editorial" id="episode-faq">
+        <h2 class="ep-kit-heading">Frequently asked questions</h2>
+${faqs.map(([question, answer]) => `        <h3>${esc(question)}</h3>
+        <p>${esc(answer)}</p>`).join("\n")}
+      </div>`,
+  ].filter(Boolean).join("\n");
+}
+
+function episodeKitHtml(g, { reach = {}, clips = [], insights = [], editorial } = {}) {
   const total = (reach.views || 0) + (reach.listens || 0);
-  const combinedStat = total > 0 ? `${fmtViews(total)} ${reach.listens > 0 ? "views & listens" : "views"}` : "";
+  const combinedStat = total > 0 ? `${fmtViews(total)} ${reach.listens > 0 ? "views &amp; listens" : "views"} across tracked platforms` : "";
   const episodeUrl = `https://www.youtube.com/watch?v=${esc(g.youtubeId)}`;
+  const editorialBlock = episodeEditorialHtml(g, editorial);
   const transcriptFormats = transcriptFormatsForSlug(g.episodeSlug);
   const guestLinks = [];
   if (g.website) {
@@ -1714,6 +1749,7 @@ ${clips.map((clip) => {
   return `
   <style>
     .ep-kit{padding:0 0 2rem}.ep-kit-shell{background:linear-gradient(180deg,rgba(10,14,28,1) 0%,#04060e 100%);border-top:1px solid rgba(255,255,255,0.08);border-bottom:1px solid rgba(255,255,255,0.08)}.ep-kit-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem}.ep-kit-stat{color:#A6D2E6;font-size:1rem}.ep-kit-links,.ep-kit-guest-links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}.ep-kit-transcripts{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:1rem}.ep-kit-tx-label{color:#A6D2E6;font-size:.8rem;letter-spacing:.02em}.ep-kit-guest-links--top{margin-top:0;margin-bottom:1.5rem;align-items:center}.ep-kit-links-label{flex-basis:100%;color:#A6D2E6;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.1rem}.ep-kit-guest-link{border-color:rgba(212,168,75,.55)}.ep-kit-moments{margin-top:2rem}.ep-kit-moment-list{display:flex;flex-direction:column;gap:.5rem;margin-top:1rem}.ep-kit-moment{display:flex;gap:.9rem;align-items:baseline;color:inherit;text-decoration:none;padding:.7rem .9rem;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,0.08);border-radius:10px;transition:border-color .3s,transform .3s}.ep-kit-moment:hover{border-color:rgba(212,168,75,.5);transform:translateX(3px)}.ep-kit-ts{color:#D4A84B;font-variant-numeric:tabular-nums;font-size:.85rem;white-space:nowrap;min-width:3.2rem}.ep-kit-moment-text{display:flex;flex-direction:column;gap:.2rem}.ep-kit-moment-title{color:#fff;font-size:.9rem;font-weight:500}.ep-kit-moment-insight{color:rgba(166,210,230,0.75);font-size:.8rem;line-height:1.4}.ep-kit-heading{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;line-height:1.15;margin-bottom:1rem}.ep-kit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,190px));justify-content:center;gap:1rem;margin-top:1rem}.ep-kit-card{display:block;color:inherit;text-decoration:none;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;overflow:hidden;transition:transform .3s,border-color .3s}.ep-kit-card:hover{transform:translateY(-3px);border-color:rgba(212,168,75,.5)}.ep-kit-thumb{aspect-ratio:3/4;position:relative;background:#0a0f1e}.ep-kit-thumb img{width:100%;height:100%;object-fit:cover;object-position:center top}.ep-kit-badge{position:absolute;left:.65rem;bottom:.65rem;background:rgba(4,6,14,.85);color:#7EB8DA;padding:.2rem .45rem;border-radius:999px;font-size:.65rem}.ep-kit-body{padding:.9rem .9rem 0}.ep-kit-clip-title{font-size:.82rem;line-height:1.4;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;max-height:2.8em;overflow:hidden}.ep-kit-clip-meta{font-size:.75rem;color:rgba(166,210,230,0.6);margin-top:.25rem;padding:.25rem 0 .9rem}
+    .ep-editorial{max-width:68ch;margin-top:2rem}.ep-editorial ul{padding-inline-start:1.25em}.ep-editorial figure{margin:0 0 1rem;padding-inline-start:1rem;border-inline-start:2px solid #D4A84B}.ep-editorial blockquote{margin:0}.ep-editorial a{color:#A6D2E6}.ep-editorial h3{font-size:1rem;margin:1.25rem 0 .25rem}
   </style>
   <section class="ep-kit ep-kit-shell">
     <div class="section-container">
@@ -1721,7 +1757,8 @@ ${guestLinksBlock ? `      ${guestLinksBlock}\n` : ""}${combinedStat ? `      <p
         <a href="${episodeUrl}" target="_blank" rel="noopener noreferrer" class="share-btn share">Watch on YouTube</a>
         <a href="${SHOW_LINKS.apple}" target="_blank" rel="noopener noreferrer" class="share-btn share">Listen on Apple Podcasts</a>
         <a href="${SHOW_LINKS.spotify}" target="_blank" rel="noopener noreferrer" class="share-btn share">Listen on Spotify</a>
-      </div>${transcriptBlock ? `\n      ${transcriptBlock}` : ""}${momentsBlock ? `\n      ${momentsBlock}` : ""}${clipBlocks ? `\n      ${clipBlocks}` : ""}
+      </div>${transcriptBlock ? `\n      ${transcriptBlock}` : ""}${momentsBlock ? `\n      ${momentsBlock}` : ""}
+${editorialBlock}${clipBlocks ? `\n      ${clipBlocks}` : ""}
     </div>
   </section>`;
 }
@@ -2362,6 +2399,7 @@ function updateLlms(llms, guests, byGuest, items) {
 
 async function main() {
   const guestsCfg = JSON.parse(readFileSync(join(ROOT, "data/guests.json"), "utf8"));
+  const editorialBySlug = JSON.parse(readFileSync(join(ROOT, "data/episode-editorial.json"), "utf8"));
   const guests = guestsCfg.guests;
   const feedPath = join(ROOT, "data/feed.json");
   const existingFeed = JSON.parse(readFileSync(feedPath, "utf8"));
@@ -2719,17 +2757,23 @@ async function main() {
     const episodeWithVideo = updateEpisodeVideo(episodeHtml, g);
     const hasYoutubeEmbed = /<iframe\b[^>]+src=["'][^"']*youtube\.com\/embed\//i.test(episodeWithVideo);
     const insights = hasYoutubeEmbed ? readInsights(g.episodeSlug) : [];
-    const updatedEpisodeHtml = updateEpisodeSeo(episodeWithVideo, g, {
+    const editorial = editorialBySlug[g.episodeSlug];
+    const youtubeViews = youtubeViewCount(episodeItem);
+    const updatedEpisodeHtml = updateEpisodeSeo(episodeWithVideo.replace(
+      /(<span class="episode-youtube-views")[^>]*>[^<]*<\/span>/,
+      (_, span) => youtubeViews ? `${span}>${fmtViews(youtubeViews)} YouTube views</span>` : `${span} hidden></span>`,
+    ), g, {
       item: episodeItem,
       insights,
+      faqs: editorial?.faqs,
     });
     writeFileSync(
       episodePath,
       injectBetween(updatedEpisodeHtml, "AUTO-EP-KIT", episodeKitHtml(g, {
-        item: episodeItem,
         reach: guestReach[g.slug],
         clips,
         insights,
+        editorial,
       })),
     );
   }
