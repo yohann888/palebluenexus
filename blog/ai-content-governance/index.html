@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI content governance: what should an automated editor check? | Pale Blue Nexus</title>
+  <meta name="description" content="Matt Blumberg explains how content teams can check terminology and style, route judgment calls to people, and review existing content." />
+  <link rel="canonical" href="https://palebluenexus.com/blog/ai-content-governance/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AI content governance: what should an automated editor check?" />
+  <meta property="og:description" content="Matt Blumberg explains how content teams can check terminology and style, route judgment calls to people, and review existing content." />
+  <meta property="og:url" content="https://palebluenexus.com/blog/ai-content-governance/" />
+  <meta property="og:site_name" content="Pale Blue Nexus" />
+  <meta property="og:image" content="https://palebluenexus.com/images/guest-matt-blumberg.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/blog/_astro/blog.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI content governance: what should an automated editor check?",
+    "description": "Matt Blumberg explains how content teams can check terminology and style, route judgment calls to people, and review existing content.",
+    "mainEntityOfPage": "https://palebluenexus.com/blog/ai-content-governance/",
+    "url": "https://palebluenexus.com/blog/ai-content-governance/",
+    "image": "https://palebluenexus.com/images/guest-matt-blumberg.jpg",
+    "inLanguage": "en",
+    "articleSection": "Technology",
+    "author": {
+      "@type": "Organization",
+      "name": "Pale Blue Nexus",
+      "url": "https://palebluenexus.com/"
+    },
+    "citation": "https://palebluenexus.com/episodes/matt-blumberg/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a guardian agent for content?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Blumberg uses the term for AI that checks other AI output, and says the same checks can also run on material written by people. A content check can compare a draft against rules for terminology, style or another standard."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which AI content edits should a human review?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Blumberg’s example, a missing comma and an unsupported claim carry different risks. Route changes that affect meaning, evidence or compliance to a person rather than silently applying them."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Pale <span>Blue</span> Nexus</a>
+    <div class="nav-links">
+      <a href="/episodes/">Episodes</a>
+      <a href="/blog/">Blog</a>
+      <a href="/book/">Be a Guest</a>
+    </div>
+    <button type="button" class="nav-hamburger" aria-label="Menu" aria-controls="navMobile" aria-expanded="false" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="/episodes/">Episodes</a>
+  <a href="/blog/">Blog</a>
+  <a href="/book/">Be a Guest</a>
+</div>
+
+<div class="article-container">
+  <main class="article-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span>/</span>
+      <a href="/blog/">Blog</a>
+      <span>/</span>
+      <span>Technology</span>
+    </nav>
+    <header class="article-header">
+      <div class="article-category"><span class="pill pill-technology">Technology</span></div>
+      <h1 class="article-title">AI content governance: what should an automated editor check?</h1>
+      <div class="article-meta"><span class="article-byline">By Pale Blue Nexus</span></div>
+    </header>
+    <hr class="article-divider" />
+    <article class="article-body">
+      <p>For a content team, AI governance starts with deciding what a machine may correct and what a person must approve. Put the standard in writing, allow automatic fixes for clear violations, and give consequential or ambiguous changes to a named reviewer. The same review rules can apply to drafts written by people or by AI.</p>
+      <p><strong>Source episode:</strong> <a href="/episodes/matt-blumberg/">Watch or listen to Matt Blumberg (Episode 13)</a>.</p>
+
+      <blockquote>
+        <p>“AI to check the AI.”</p>
+        <cite>Matt Blumberg, <a href="/transcripts/matt-blumberg.en.srt">14:54 in the transcript</a></cite>
+      </blockquote>
+
+      <h2 id="section-1">Turn the style guide into a checkable rule</h2>
+      <p>Markup AI’s Matt Blumberg describes checking work against a company’s terminology dictionary, preferred terms or brand style guide. Instead of asking whether a page sounds right, ask whether it follows a specific rule. A preferred product spelling, for instance, gives a reviewer a concrete finding to confirm or reject.</p>
+      <p>Start with the rules your team already enforces. For each one, write down the preferred form, where the rule applies, and an exception. If a term in a quoted customer email doesn't follow your guide, for example, flagging it for a person is safer than rewriting the customer's words.</p>
+
+      <h2 id="section-2">Separate fixes from decisions</h2>
+      <p>Blumberg describes grouping findings by risk and requiring a person for high-risk cases. He contrasts a missing comma with a claim that might not comply with a substantiation requirement. Both may show up in the same scan, but fixing the punctuation isn't the same decision as approving the claim.</p>
+      <p>Define what the reviewer should see: the original sentence, the rule it might break and the suggested change. For a factual claim, ask for the supporting source before clearing the issue. That gives the reviewer a decision to make instead of another draft to read from scratch.</p>
+
+      <h2 id="section-3">Check published content as well as drafts</h2>
+      <p>Blumberg gives an example of a client asking about content from an acquisition that didn’t follow its brand standards. That’s a different job from checking one new draft: first you need to find where the mismatch occurs, then decide what to change. The same terminology rule can apply to a support page and a marketing page, even if different people approve the edits.</p>
+      <p>Try a small selection of existing pages before applying a rule across an archive. Compare flagged examples with the actual style guide and record any exceptions the check missed. Keep the scan and the decision to publish changes separate.</p>
+
+      <h2 id="section-4">Put the first check into practice</h2>
+      <p>Take a recent draft and mark one change the editor could apply directly and one it should only flag. Then have a second person review those choices without seeing your answers. Wherever you disagree, make the rule or the approval criteria more specific before handing that decision to a tool.</p>
+
+      <section class="faq-section" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq-item">
+          <h3 class="faq-q">What is a guardian agent for content?</h3>
+          <p class="faq-a">Blumberg uses the term for AI that checks other AI output, and says the same checks can also run on material written by people. A content check can compare a draft against rules for terminology, style or another standard.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">Which AI content edits should a human review?</h3>
+          <p class="faq-a">In Blumberg’s example, a missing comma and an unsupported claim carry different risks. Route changes that affect meaning, evidence or compliance to a person rather than silently applying them.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+  <aside class="article-sidebar">
+    <nav class="toc-widget" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ul class="toc-list">
+        <li><a href="#section-1">Turn the style guide into a checkable rule</a></li>
+        <li><a href="#section-2">Separate fixes from decisions</a></li>
+        <li><a href="#section-3">Check published content as well as drafts</a></li>
+        <li><a href="#section-4">Put the first check into practice</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ul>
+    </nav>
+  </aside>
+</div>
+<script>
+function toggleMenu(button) {
+  const isOpen = document.getElementById('navMobile').classList.toggle('open');
+  button.setAttribute('aria-expanded', isOpen);
+}
+</script>
+</body>
+</html>

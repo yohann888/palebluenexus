@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI inference infrastructure: what happens after you send a prompt? | Pale Blue Nexus</title>
+  <meta name="description" content="Learn how prefill, quantization and caching shape the cost and speed of running AI models, with DeepInfra’s Nikola Borisov." />
+  <link rel="canonical" href="https://palebluenexus.com/blog/ai-inference-infrastructure/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AI inference infrastructure: what happens after you send a prompt?" />
+  <meta property="og:description" content="Learn how prefill, quantization and caching shape the cost and speed of running AI models, with DeepInfra’s Nikola Borisov." />
+  <meta property="og:url" content="https://palebluenexus.com/blog/ai-inference-infrastructure/" />
+  <meta property="og:site_name" content="Pale Blue Nexus" />
+  <meta property="og:image" content="https://palebluenexus.com/images/guest-nikola-borisov.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/blog/_astro/blog.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI inference infrastructure: what happens after you send a prompt?",
+    "description": "Learn how prefill, quantization and caching shape the cost and speed of running AI models, with DeepInfra’s Nikola Borisov.",
+    "mainEntityOfPage": "https://palebluenexus.com/blog/ai-inference-infrastructure/",
+    "url": "https://palebluenexus.com/blog/ai-inference-infrastructure/",
+    "image": "https://palebluenexus.com/images/guest-nikola-borisov.jpg",
+    "inLanguage": "en",
+    "articleSection": "Technology",
+    "author": {
+      "@type": "Organization",
+      "name": "Pale Blue Nexus",
+      "url": "https://palebluenexus.com/"
+    },
+    "citation": "https://palebluenexus.com/episodes/nikola-borisov/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is AI inference infrastructure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is the hardware and software that run a trained model when a request arrives. In Borisov’s example, the model processes the input before generating output tokens."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do inference costs matter for AI agents?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An agent may issue similar requests repeatedly as it adds information. Borisov explains that reusing work on the shared input can reduce how much computation the serving system repeats."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Pale <span>Blue</span> Nexus</a>
+    <div class="nav-links">
+      <a href="/episodes/">Episodes</a>
+      <a href="/blog/">Blog</a>
+      <a href="/book/">Be a Guest</a>
+    </div>
+    <button type="button" class="nav-hamburger" aria-label="Menu" aria-controls="navMobile" aria-expanded="false" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="/episodes/">Episodes</a>
+  <a href="/blog/">Blog</a>
+  <a href="/book/">Be a Guest</a>
+</div>
+
+<div class="article-container">
+  <main class="article-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span>/</span>
+      <a href="/blog/">Blog</a>
+      <span>/</span>
+      <span>Technology</span>
+    </nav>
+    <header class="article-header">
+      <div class="article-category"><span class="pill pill-technology">Technology</span></div>
+      <h1 class="article-title">AI inference infrastructure: what happens after you send a prompt?</h1>
+      <div class="article-meta"><span class="article-byline">By Pale Blue Nexus</span></div>
+    </header>
+    <hr class="article-divider" />
+    <article class="article-body">
+      <p>AI inference infrastructure is what runs a trained model when you ask it for an answer. The request doesn’t go straight from text in to text out: the model first processes what you sent, then generates the response. That distinction helps explain what makes a request slow and which work can be avoided the next time.</p>
+      <p><strong>Source episode:</strong> <a href="/episodes/nikola-borisov/">Watch or listen to Nikola Borisov (Episode 04)</a>.</p>
+
+      <blockquote>
+        <p>“And running them is what's called inference.”</p>
+        <cite>Nikola Borisov, <a href="/transcripts/nikola-borisov.en.srt">04:10 in the transcript</a></cite>
+      </blockquote>
+
+      <h2 id="section-1">A request has two stages</h2>
+      <p>DeepInfra’s Nikola Borisov uses a prompt with a large document attached to explain the difference. Before the first token arrives, the model needs to process the material you supplied. He calls this the <em>prefill</em> phase. The model then starts generating the tokens that make up the answer.</p>
+      <p>Those stages give you two different things to look at when an application feels slow: how long it takes to see the first token and how long it takes for the answer to finish. If you're comparing services, ask both questions on the same prompt and document. A single end-to-end number won’t tell you where you spent your time waiting.</p>
+
+      <h2 id="section-2">Quantization changes how the model is represented</h2>
+      <p>Borisov describes quantization as representing the model’s parameters with fewer bits. A smaller representation can let a provider fit the model on fewer cards or leave more room for caching. In his account, lower-precision math and the hardware’s ability to run it are part of the economics of serving the model, not a change to what the user asks it.</p>
+      <p>For an application team, the practical question isn’t simply which representation is smallest. Try the workloads you actually run and check the answers as well as the speed. An infrastructure decision is only useful if the application still does its job.</p>
+
+      <h2 id="section-3">Caching avoids doing the same work again</h2>
+      <p>Borisov gives the example of an agent making nearly the same request repeatedly, with a little material added each time. When the serving system can reuse work from the earlier request, the GPUs don’t have to process the entire shared portion again. This is the intuition behind the key-value (KV) caching he discusses.</p>
+      <p>Consider an assistant that consults the same reference document as a conversation grows. Compare a first request with a later request that repeats the reference and adds a question. That shows you something a benchmark made up entirely of unrelated prompts cannot: whether your real workload offers work to reuse.</p>
+
+      <h2 id="section-4">What to ask when picking a serving setup</h2>
+      <p>Start by splitting your sample requests into new inputs and repeated inputs. Note how long each takes to start and finish, and ask how the provider prices cached inputs. Borisov describes offering cached-token pricing; that makes the difference between one-off and repeated requests relevant to the bill as well as the wait.</p>
+      <p>Test with a long input, too. A short demo prompt won’t tell you what happens when the model has to read the sort of material your users actually send. The point is to evaluate the serving setup with your request patterns rather than infer its performance from the model name.</p>
+
+      <section class="faq-section" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq-item">
+          <h3 class="faq-q">What is AI inference infrastructure?</h3>
+          <p class="faq-a">It is the hardware and software that run a trained model when a request arrives. In Borisov’s example, the model processes the input before generating output tokens.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">Why do inference costs matter for AI agents?</h3>
+          <p class="faq-a">An agent may issue similar requests repeatedly as it adds information. Borisov explains that reusing work on the shared input can reduce how much computation the serving system repeats.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+  <aside class="article-sidebar">
+    <nav class="toc-widget" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ul class="toc-list">
+        <li><a href="#section-1">A request has two stages</a></li>
+        <li><a href="#section-2">Quantization changes how the model is represented</a></li>
+        <li><a href="#section-3">Caching avoids doing the same work again</a></li>
+        <li><a href="#section-4">What to ask when picking a serving setup</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ul>
+    </nav>
+  </aside>
+</div>
+<script>
+function toggleMenu(button) {
+  const isOpen = document.getElementById('navMobile').classList.toggle('open');
+  button.setAttribute('aria-expanded', isOpen);
+}
+</script>
+</body>
+</html>
