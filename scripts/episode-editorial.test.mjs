@@ -61,3 +61,13 @@ test("Jim Rogers: the header and combined reach figures identify their sources",
   assert.match(html, /<span class="episode-youtube-views">[^<]+ YouTube views<\/span>/);
   assert.match(html, /views & listens across tracked platforms/);
 });
+
+test("Jim Rogers: the Key moment and Markdown give the verified fatherhood ages", () => {
+  const html = read("episodes/jim-rogers/index.html");
+  const title = "Why he changed his mind about fatherhood";
+  const ages = "Rogers was 60 when his first daughter was born in 2003 and 65 when his second was born in 2008.";
+  const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
+  assert.equal(graph.find((entry) => entry["@type"] === "VideoObject").hasPart.find((clip) => clip.startOffset === 1758).name, title);
+  assert.ok(html.includes(`<span class="ep-kit-moment-title">${title}</span><span class="ep-kit-moment-insight">${ages}`));
+  assert.ok(read("episodes/jim-rogers/index.md").includes(ages));
+});

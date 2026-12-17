@@ -40,7 +40,7 @@ Jim Rogers is the first guest on Pale Blue Nexus after 17 years of correspondenc
 
 - Finding your calling by accident
 - Traveling 116 countries in a yellow Mercedes
-- Becoming a father at 60
+- Changing his mind about fatherhood: Rogers was 60 when his first daughter was born in 2003 and 65 when his second was born in 2008.
 - Why Asia, not America, is the future
 - The importance of doing what you love
 - How curiosity compounds over decades
