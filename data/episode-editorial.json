@@ -1,0 +1,213 @@
+{
+  "jim-rogers": {
+    "why": "Yohann Calpu's cold email to Jim Rogers in 2009 became a correspondence that lasted 17 years before they recorded the first episode. That long lead-up is part of the story: the conversation connects the patience it takes to build a relationship with Rogers's advice to follow a curiosity even when it doesn't look like a career.",
+    "topics": ["How a cold email began the relationship", "What past technology booms can tell us about AI hype", "Why Rogers chose a yellow car for his trip", "Finding a career by pursuing what you enjoy"],
+    "quotes": [
+      [680, "On being visible on the road", "Look at that yellow car."],
+      [733, "On getting home safely", "I'm delighted to be alive."],
+      [1136, "On learning", "Ambitious people and smart people learn."]
+    ],
+    "faqs": [
+      ["Who is Jim Rogers, and why is he on Pale Blue Nexus?", "Jim Rogers co-founded the Quantum Fund with George Soros and returned 4,200% over ten years. He wrote Investment Biker and Adventure Capitalist after traveling through 116 countries. He is the show's first guest, after 17 years of correspondence with host Yohann Calpu that began with a cold email in 2009."],
+      ["What does Jim Rogers say about the AI hype cycle?", "Rogers compares today's AI excitement to earlier fears and booms around railroads, electricity and computers, and calls it a recurring pattern, not something new. A related clip says the hype cycles that change everything are separated from the ones that collapse by behavior change, not buzz."],
+      ["What career advice does Jim Rogers repeat most?", "Rogers says the most important thing anyone can do is figure out what they truly love and pursue it, regardless of money or other people's opinions. He adds that it doesn't matter what it is: if you want to be a farmer, be a farmer."],
+      ["What did Jim Rogers learn from driving around the world?", "Rogers went around the world twice, by motorcycle and by car, including a multi-year drive through 116 countries. He painted the car yellow because its rarity made him visible, which he hoped would protect him from danger. He says he is lucky to be alive, because many people who attempt such trips die."],
+      ["Where can I watch or read the Jim Rogers episode?", "The 36-minute episode is on YouTube, Apple Podcasts and Spotify. The page also offers the full transcript to download as SRT, TXT or Word, and timestamped key moments that link to the exact point in the video."]
+    ]
+  },
+  "jack-couch": {
+    "why": "Jack Couch approaches AI from two sides: how agents get the financial data they need and how buyers use them to research products. For founders, the conversation raises a useful distinction between distributing product information and building the kind of trust that makes someone want a conversation.",
+    "topics": ["Financial data access for AI agents", "Who controls access to bank data", "How AI changes product research", "Podcasts, cold outreach and conferences"],
+    "quotes": [
+      [1860, "On the future of sales and marketing", "Not only do I think it's going to go away"],
+      [2050, "On what a conference booth signals", "shows that you have money."],
+      [2728, "On the competition for data", "they need access to everything that they can get."]
+    ],
+    "faqs": [
+      ["What is Jack Couch building at Sophtron?", "Couch describes Sophtron as a way for AI agents to connect to banks, credit unions and utilities. The goal is to give agents access to financial services they otherwise might not be able to reach."],
+      ["Why does Jack Couch think AI will change sales?", "He expects buyers to ask AI tools to compare products instead of relying on a salesperson or a trade show booth. He argues that the old sales model served a period when getting product information was harder."],
+      ["Why does Jack Couch favor podcasts over cold outreach?", "Couch sees podcasts as a way to form relationships through conversation rather than knocking on doors. In the episode, he argues that kind of online connection has more staying power than flying to conferences."],
+      ["How did Jack Couch's co-founder use ChatGPT with financial data?", "Couch describes connecting Sophtron to ChatGPT so his co-founder could ask questions about her own spending. She used it to compare her spending with others and ask whether she was paying too much for subscriptions."]
+    ]
+  },
+  "austin-armstrong": {
+    "why": "Austin Armstrong contrasts the work AI can take out of video production with the relationships that still bring people to events. His account of stepping away from his agency exposes a problem automation alone can't solve: clients may have signed up to work with the founder personally.",
+    "topics": ["The Triangle startup ecosystem", "In-person connection in an AI era", "Syllaby and repeatable video production", "Building an agency around a founder", "AI-generated testimonials"],
+    "quotes": [
+      [593, "On in-person connection", "people I think are seeking in-person experiences, in-person connection again."],
+      [1095, "On the problem behind video production", "they need to create content, but they don't know what topics to create."],
+      [2507, "On depending on a founder", "they wanted to work with me. They didn't want to work with somebody else."]
+    ],
+    "faqs": [
+      ["Why did Austin Armstrong build Syllaby for business owners?", "Armstrong says many entrepreneurs know they need to make videos but don't know which topics to cover or how to keep publishing. Syllaby is his attempt to take some of that production and scheduling work off their hands."],
+      ["What does Austin Armstrong think AI means for in-person events?", "He thinks automation can free up time and leave people looking for in-person experiences again. He points to events as a place people can make connections that online work doesn't provide."],
+      ["What happened when Austin Armstrong stepped away from his agency?", "He says many clients had hired the agency because they wanted to work with him directly. When he stepped away to build Syllaby, that dependence made it hard for the agency to keep those relationships."],
+      ["Why is Austin Armstrong critical of AI-generated product reviews?", "He distinguishes automating production from presenting a fabricated review as a real person's experience. His objection is to fake testimonials and the loss of trust they create, not to using AI for routine production work."]
+    ]
+  },
+  "charles-cormier": {
+    "why": "Charles Cormier uses podcasting as a way to learn what people might pay for, not just as a way to reach an audience. His account of running agencies from a laptop and his comparison of early and automated cold email give founders two different ways to think about testing a sales channel.",
+    "topics": ["Running an agency remotely", "Testing a B2B offer through podcast conversations", "Why cold email changed as automation spread", "The limits of reply-rate metrics"],
+    "quotes": [
+      [238, "On running agencies remotely", "making very good money from my laptop, from my agencies"],
+      [453, "On testing a B2B idea", "use a podcast to find out what's your product market fit."],
+      [1985, "On reading early cold-email metrics", "nothing was automated."]
+    ],
+    "faqs": [
+      ["How does Charles Cormier suggest using a podcast to find product-market fit?", "Cormier recommends starting with a B2B business and using podcast conversations to find out what the market needs. In his framing, the conversation is a way to learn before committing to an offer."],
+      ["What does Charles Cormier say changed when cold email became automated?", "He contrasts the early days of manually sending email with a market where many senders can automate outreach. His point is that a reply rate from a handful of manual emails doesn't tell you how an automated campaign will perform."],
+      ["How did Charles Cormier make remote work part of his founder journey?", "Cormier recalls working as a digital nomad and running agencies from a laptop. He describes that as a period when the work supported the life he wanted, rather than keeping him tied to one place."],
+      ["What does Charles Cormier do at TopLeads?", "Cormier is the founder and CEO of TopLeads, where he builds sales and go-to-market systems that use AI. He discusses AI as a way for a small team to extend its output rather than replace the people running it."]
+    ]
+  },
+  "eliza-blank": {
+    "why": "Eliza Blank explains why edible produce can go to waste before it ever reaches a store. Her examples show where a recovery organization can intervene and why harvesting food still in the field is a different job from moving a load that's already packed.",
+    "topics": ["From The Sill to The Farmlink Project", "Moving surplus produce before retail", "Food rescue and farm relationships", "Recovering produce before harvest"],
+    "quotes": [
+      [360, "On what Farmlink recovers", "we will recover surplus produce all along the supply chain before retail."],
+      [490, "On the logistics of food rescue", "coordinating and making this happen day-to-day is not the hardest thing."],
+      [1038, "On recovering food in the field", "supports farmers and can feed people"]
+    ],
+    "faqs": [
+      ["What is The Farmlink Project that Eliza Blank leads?", "Blank describes it as a national nonprofit that recovers surplus produce. It works before the retail stage, connecting food that might otherwise go to waste with people who need it."],
+      ["How did Eliza Blank go from The Sill to The Farmlink Project?", "Blank founded The Sill, a houseplant company, before becoming CEO of Farmlink. The episode follows her from building a business around plants to leading a nonprofit that works with growers and surplus food."],
+      ["What does Eliza Blank mean by pre-harvest food recovery?", "It means recovering produce that is still in the field rather than redirecting food that has already been harvested. Blank says it costs more to do, but it opens a way to support farmers and feed people with crops that are already there."],
+      ["Why does Eliza Blank say surplus food can be hard to recover?", "Moving a load is only one part of the work. Blank points to disruptions such as a processor closing and to the timing required to harvest and distribute produce before it spoils."]
+    ]
+  },
+  "haren-bhakta": {
+    "why": "Haren Bhakta asks what an index buys more of when a large shareholder sells. His Berkshire Hathaway example gives investors a way to see the difference between weighting a stock for its available float and weighting it for the stake insiders have in the business.",
+    "topics": ["What sparked the Inside Ownership Index", "Berkshire Hathaway and succession", "Free-float weighting versus insider ownership", "Insider stakes and historic stock returns"],
+    "quotes": [
+      [120, "On trusting an owner-operator", "I don't believe in the company in the same way without him."],
+      [220, "On the question behind the index", "what if we weighted the portfolio according to their ownership?"],
+      [909, "On which companies had insider ownership", "they were not all founder-led."]
+    ],
+    "faqs": [
+      ["Why did Haren Bhakta start the Inside Ownership Index?", "Bhakta recalls wondering what would happen to his conviction in Berkshire Hathaway after Warren Buffett was gone. That prompted him to ask what would happen if a portfolio weighted businesses by insider ownership instead."],
+      ["Why does Haren Bhakta say an index can buy more after an insider sells?", "He explains that some indexes weight companies using the shares available to public investors. When a large insider stake becomes part of that public float, the index can give the stock more weight even though the insider owns less."],
+      ["Does Haren Bhakta equate insider ownership with founder-led companies?", "No. Bhakta notes that some companies in his review had substantial insider stakes without being founder-led, and that the owner with a meaningful stake was not necessarily the CEO."],
+      ["Why does Haren Bhakta care about how much stock managers own?", "He argues that someone who owns a meaningful stake feels the financial effects of their decisions differently from a hired executive. The episode explores that incentive as an investing lens rather than a guarantee of returns."]
+    ]
+  },
+  "mary-grove": {
+    "why": "Mary Grove explains how Bread & Butter Ventures tries to learn from operators who might also become a startup's customers. The episode shows what that looks like in healthcare, where an introduction can come from a hospital already using a product and the stakes go beyond whether the technology works in a demo.",
+    "topics": ["Venture capital beyond the major hubs", "Bread & Butter Ventures' Innovation Circle", "Hospital partnerships and Qrounds", "Opportunity and caution in healthcare AI"],
+    "quotes": [
+      [235, "On markets outside the major hubs", "So if you look at every other ecosystem by definition is emerging in that sense."],
+      [863, "On whether AI is in a bubble", "I think that we are in an AI bubble."],
+      [1287, "On the stakes in healthcare", "its patient lives at stake"]
+    ],
+    "faqs": [
+      ["Why does Mary Grove invest outside the largest venture capital hubs?", "Grove says venture funding is concentrated in Silicon Valley, New York and Boston. Bread & Butter Ventures looks for founders outside those hubs and draws on local and industry relationships to find them."],
+      ["What is Mary Grove's Innovation Circle at Bread & Butter Ventures?", "Grove describes it as a formal group of enterprise partners working with the firm and its early-stage companies. Those relationships help the firm hear directly from operators about problems and products in use."],
+      ["How did a hospital help Mary Grove find Qrounds?", "Grove says a health system that was already using Qrounds brought the company back to Bread & Butter's attention. The firm went on to lead the seed round for the hospital communication platform."],
+      ["What does Mary Grove say about the promise and risks of healthcare AI?", "Grove sees healthcare as one of AI's most important areas of application. She also urges caution because the consequences of a mistake can fall on patients."]
+    ]
+  },
+  "matt-blumberg": {
+    "why": "Matt Blumberg discusses what happens after a company starts generating content with AI: someone still needs to check whether it is accurate and sounds like the company. His examples help teams decide which rules a content system should check before it publishes anything.",
+    "topics": ["AI content generation versus editing", "Brand guidelines and preferred terminology", "Guardian agents and compliance checks", "Role of people in reviewing generated material"],
+    "quotes": [
+      [317, "On the shift from writing to editing", "LLMs have turned people from writers into editors."],
+      [504, "On the material a content checker uses", "dictionary or glossary of preferred terms"],
+      [858, "On the name for review agents", "Gartner sort of coined this term guardian agents a while back"]
+    ],
+    "faqs": [
+      ["What problem is Matt Blumberg trying to solve with Markup AI?", "Blumberg describes tools that check enterprise content for issues such as terminology, brand voice and compliance. The goal is to spot or fix problems before publishing, whether the draft came from a person or an AI system."],
+      ["Why does Matt Blumberg say language models turn writers into editors?", "Blumberg recounts a client handing writing over to language models and then spending much of the team's time correcting their output. The work didn't go away; it moved from writing a first draft to repairing and reviewing it."],
+      ["What does Matt Blumberg mean by a guardian agent?", "In this conversation, a guardian agent checks content against rules such as a brand guide, glossary or compliance requirements. It plays a different role from the tool that generated the draft."],
+      ["How do company style guides fit into Matt Blumberg's AI content workflow?", "He describes using a company's preferred terms and style rules when checking documents or webpages. That lets a review catch inconsistencies that a general-purpose grammar check might miss."]
+    ]
+  },
+  "nectarios-economakis": {
+    "why": "Nectarios Economakis separates two questions for Canadian founders: whether to take a good offer from abroad and whether enough local investors can make one. He also explains why he is wary of investors who dismiss an idea before seeing whether it works for customers.",
+    "topics": ["Amiral Ventures and the gap in Canadian funding", "Why founders take capital from the US", "Uncertainty in judging startup ideas", "The difference between users and paying customers"],
+    "quotes": [
+      [159, "On what founders should look for in an investor", "Founders should get the best possible terms and best possible partner they can"],
+      [165, "On the local funding gap", "there's just not enough capital locally."],
+      [596, "On predicting venture outcomes", "no one knows. Like everyone's pretending."]
+    ],
+    "faqs": [
+      ["Why did Nectarios Economakis start investing with Amiral Ventures?", "Economakis sees a gap in Canadian venture funding, especially in firms willing to lead rounds and write term sheets. He describes Amiral Ventures as a way to bring more of that capital to local companies."],
+      ["Why does Nectarios Economakis think Canadian founders turn to US investors?", "He points to the greater availability of capital and the draw of large technology companies in the US. He doesn't fault founders for choosing the best terms and partners they can get."],
+      ["Why is Nectarios Economakis cautious about rejecting unusual startup ideas?", "Economakis says venture history is full of ideas that were dismissed before succeeding. He takes that as a reason to be humble about predicting which ideas will work from the sidelines."],
+      ["How does Nectarios Economakis distinguish users from customers?", "He notes that the person who uses a product isn't always the person paying for it. A startup still needs to satisfy its users when their participation is what makes the business model work."]
+    ]
+  },
+  "nikola-borisov": {
+    "why": "Nikola Borisov breaks inference down into the work a model does before its first token and the work it does as it generates more. That distinction gives buyers a better starting point for comparing providers than the name of a GPU or a headline price alone.",
+    "topics": ["Why DeepInfra focuses on inference", "Pricing mixture-of-experts models", "What happens before a model emits its first token", "Open versus closed models", "The useful life of older GPUs"],
+    "quotes": [
+      [80, "On what an AI model is", "they're just a computer application"],
+      [1300, "On work before the first token", "look for all the data you've given it before it starts giving you the first token."],
+      [1809, "On the gap between models", "it's it's coming closer and closer."]
+    ],
+    "faqs": [
+      ["Why did Nikola Borisov start DeepInfra?", "Borisov and his co-founders saw that running emerging AI models required a different amount of computation from conventional applications. DeepInfra grew out of that need for infrastructure to serve models in production."],
+      ["How does Nikola Borisov explain pricing for mixture-of-experts models?", "He explains that these models don't use every expert for every token. DeepInfra priced a Mistral model based on the experts active during inference rather than treating its full parameter count as the work needed for each request."],
+      ["What does Nikola Borisov mean by the prefill phase of AI inference?", "Prefill is the work the model does to process the input before it gives you a first token. Borisov illustrates it with a request where you attach a long document the model must process before responding."],
+      ["What does Nikola Borisov say about older GPUs becoming obsolete?", "Borisov questions whether newer hardware will quickly make older GPUs useless. He points to continued demand and utilization for earlier GPU generations as reasons not to assume they will sit idle."]
+    ]
+  },
+  "steve-gullans": {
+    "why": "Steve Gullans talks about using feedback to help people practice attention, then explains why his company started with schools instead of selling directly to individuals. The episode offers a look at both the technology and the very practical question of who can support it in daily use.",
+    "topics": ["Brainwave feedback and attention training", "Why Thynk started with schools", "The difference between engagement and sustained practice", "Making a pitch relevant to investors"],
+    "quotes": [
+      [216, "On reaching users as a small team", "don't go direct to consumer because we're a very small team right now."],
+      [233, "On why flow is useful", "we all wish we could get into a flow state"],
+      [2598, "On preparing for investor meetings", "think about what it is that they care most about"]
+    ],
+    "faqs": [
+      ["What is Steve Gullans building at Thynk?", "Gullans describes a headset that reads brainwaves and uses feedback to help people practice regulating attention. He uses the example of getting into a flow state when a task calls for focus."],
+      ["Why did Steve Gullans start with schools instead of selling directly to consumers?", "Gullans points to the size of his team and the support needed to sell to individual households. Schools were the first market where the team chose to deliver the training."],
+      ["How does Steve Gullans distinguish attention training from a typical game?", "He frames the activity as practice that requires sustained effort, not just an experience designed to keep someone playing. The goal he describes is learning to regulate attention, rather than maximizing time spent with the game."],
+      ["What fundraising advice does Steve Gullans give startup CEOs?", "Gullans urges founders to find out what an investor cares about before the meeting. He contrasts that with spending the entire pitch on the technology the founder is already excited about."]
+    ]
+  },
+  "vadim-peskov": {
+    "why": "Vadim Peskov questions whether speed measures anything useful when AI can close tickets or generate code faster. His distinction between starting a new project and changing an old one gives engineering teams a more concrete way to ask where AI will save them work.",
+    "topics": ["The limits of the tenfold productivity claim", "New software versus legacy development", "Automation in compliance-heavy industries", "Levels of AI coding assistance"],
+    "quotes": [
+      [161, "On counting tickets when agents are involved", "in many cases humans do not touch the tickets"],
+      [239, "On scoping an AI development project", "it's also really important to determine if it's a new project"],
+      [1962, "On the first level of coding assistance", "we have uh the first level"]
+    ],
+    "faqs": [
+      ["Why is Vadim Peskov skeptical of the idea of a 10x engineer?", "Peskov questions what speed or output measures when AI can handle tickets without a person touching them. He points to architecture as work that doesn't show up clearly in a simple output count."],
+      ["What does Vadim Peskov say about AI on legacy software projects?", "He treats changing an existing project as a different job from building a new one. Old architecture and code can still constrain the work, even if a coding agent can generate changes quickly."],
+      ["Why does Vadim Peskov look for software opportunities in regulated industries?", "Peskov likes looking where competition is less obvious, including compliance-heavy areas such as banking and healthcare. He contrasts that with building another product in a crowded market, such as marketing automation."],
+      ["What kinds of AI coding assistance does Vadim Peskov distinguish?", "Peskov describes a basic copilot level where AI assists a developer. He contrasts that with workflows that assign larger parts of the development work to agents."]
+    ]
+  },
+  "victor-lugli": {
+    "why": "Victor Lugli distinguishes a tool that works well with data from a person who understands what matters to someone in a particular conversation. That distinction links his view of AI with his approach to business persuasion and the gap he sees between brain research and public understanding.",
+    "topics": ["The gap between neuroscience and public understanding", "Neuroinductive practice and rhetoric", "Persuasion and benefits for the other person", "Data processing versus human intelligence", "Brain-machine interfaces as an investment theme"],
+    "quotes": [
+      [235, "On how much neuroscience already knows", "We know very much already about uh how our brain uh works"],
+      [1275, "On whether AI is intelligence", "you know it's not intelligence"],
+      [1278, "On what AI does well", "it's a very effective way to manage and to uh uh elaborate data"]
+    ],
+    "faqs": [
+      ["What does Victor Lugli say about whether AI is intelligent?", "Lugli says AI is effective at managing and processing data. He doesn't equate that with human intelligence, which he sees as better able to understand and respond to a specific person."],
+      ["What does Victor Lugli mean by neuroinductive practice?", "Lugli uses that name for a framework behind the Lugli Group's work. In the episode he traces its origins to rhetoric, political science, psychology and cognitive neuroscience."],
+      ["What does Victor Lugli say effective CEOs do in a conversation?", "Lugli says that having a resource or idea is not enough. What matters to him is making the connection between what you have and the benefit it offers the person you're talking to."],
+      ["Why does Victor Lugli discuss investing in brain-machine interfaces?", "Lugli says he has invested in the area since its early days. He discusses it as a long-term interest grounded in his belief that closer integration between brains and technology will become more common."]
+    ]
+  },
+  "vitaly-golomb": {
+    "why": "Vitaly Golomb talks about what happens when work changes faster than people and institutions can adapt. The episode moves from workers' ability to retrain to a much more concrete test of technology adoption: whether someone would actually want a humanoid robot moving around their home.",
+    "topics": ["Job displacement and the speed of change", "How fast policymakers can respond", "Social consequences of losing work", "Safety and adoption of home robots"],
+    "quotes": [
+      [128, "On job displacement", "there's no way that jobs will not be lost"],
+      [834, "On preparing for rapid change", "So, we need to get ahead of it."],
+      [2678, "On the market for humanoid robots", "So, I'm pretty bearish on humanoids."]
+    ],
+    "faqs": [
+      ["Why does Vitaly Golomb expect AI to displace jobs?", "Golomb argues that the change is happening within a much shorter period than earlier industrial shifts. His concern is that workers already midway through a career may not have enough time to retrain and find a new role."],
+      ["Why does Vitaly Golomb worry policymakers won't keep up with AI?", "He sees advances in AI and robotics moving faster than governments can design guardrails. He argues that policymakers need to prepare before those advances have already reshaped the labor market."],
+      ["How does Vitaly Golomb connect job displacement to political instability?", "Golomb argues that losing a job can also mean losing status and a sense of community. He uses historical comparisons to explain how political movements can exploit that sense of loss."],
+      ["Why is Vitaly Golomb skeptical of humanoid robots in homes?", "He asks listeners to imagine a heavy robot moving around children, pets and stairs. In his view, those safety concerns and the question of what people would pay make adoption less straightforward than a demo makes it look."]
+    ]
+  }
+}
