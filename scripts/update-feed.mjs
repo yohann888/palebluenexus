@@ -1968,7 +1968,7 @@ function guestsDirectoryData(guests, guestReach) {
     try {
       if (guest.website) company = new URL(guest.website).hostname.replace(/^www\./, "");
     } catch {}
-    const nameParts = String(guest.name || "").trim().split(/\s+/).filter(Boolean);
+    const nameParts = String(guest.name || "").split(",", 1)[0].trim().split(/\s+/).filter(Boolean);
     const reach = guestReach[guest.slug] || {};
     const total = (reach.views || 0) + (reach.listens || 0);
     return {
@@ -2592,10 +2592,11 @@ async function main() {
   let partnerHtml = readFileSync(partnerPath, "utf8");
   if (stats) {
     const subs = esc(stats.youtube?.subscribersText || fmtViews(stats.youtube?.subscribers || 0));
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-HERO-SUBS", subs);
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-HERO-VIEWS", fmtViews(totalReach));
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-AUD-SUBS", subs);
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-AUD-VIEWS", fmtViews(totalReach));
+    const reach = fmtViews(totalReach);
+    for (const section of ["HERO", "AUD", "HISTORY", "TIMING"]) {
+      partnerHtml = injectBetween(partnerHtml, `AUTO-PARTNER-${section}-SUBS`, subs);
+      partnerHtml = injectBetween(partnerHtml, `AUTO-PARTNER-${section}-VIEWS`, reach);
+    }
   }
   writeFileSync(partnerPath, partnerHtml);
   log("updated partner/index.html audience stats");
