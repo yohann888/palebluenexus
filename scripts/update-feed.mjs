@@ -1726,15 +1726,18 @@ ${guestLinksBlock ? `      ${guestLinksBlock}\n` : ""}${combinedStat ? `      <p
   </section>`;
 }
 
+function indexListSchema(name, entries) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    itemListElement: entries.map((item, index) => ({ "@type": "ListItem", position: index + 1, item })),
+  };
+  return `\n  <script type="application/ld+json">\n${JSON.stringify(schema, null, 2).replace(/</g, "\\u003c")}\n  </script>`;
+}
+
 function episodeIndexCardsHtml(guests, items) {
-  const published = guests
-    .filter((g) => g.status === "published" && g.episodeSlug && g.youtubeId)
-    .sort((a, b) => {
-      const aNumber = parseInt(String(a.episode).match(/\d+/)?.[0] || "0", 10);
-      const bNumber = parseInt(String(b.episode).match(/\d+/)?.[0] || "0", 10);
-      return bNumber - aNumber;
-    });
-  return `\n${published.map((g) => {
+  return `\n${guests.map((g) => {
     const item = items.find((i) => i.id === g.youtubeId);
     const duration = g.duration || item?.duration || "";
     const thumb = `https://img.youtube.com/vi/${esc(g.youtubeId)}/hqdefault.jpg`;
@@ -1826,16 +1829,35 @@ async function fetchChannelStats(ttPosts = []) {
   return stats;
 }
 
-// Cumulative reach band, injected high on the homepage.
-function statsBandHtml(stats, podcastTotal = 0) {
-  if (!stats) return "";
+function reachStats(stats, podcastTotal) {
   const videos = (stats.youtube?.videos || 0) + (stats.tiktok?.videos || 0);
   const totalReach = (stats.totalViews || 0) + podcastTotal;
-  const items = [
+  return [
     { n: fmtViews(totalReach), l: "Views &amp; listens across YouTube, TikTok &amp; podcast" },
     { n: esc(stats.youtube?.subscribersText || fmtViews(stats.youtube?.subscribers || 0)), l: "YouTube subscribers" },
     { n: String(videos), l: "Videos &amp; clips published" },
   ];
+}
+
+function mediaKitReachHtml(stats, podcastTotal) {
+  return "\n" + reachStats(stats, podcastTotal)
+    .map(({ n, l }) => `        <div><dt>${l}</dt><dd>${n}</dd></div>`).join("\n");
+}
+
+function mediaKitChannelsHtml(stats, podcast) {
+  const channels = [
+    { count: stats.youtube?.views, label: "YouTube views" },
+    { count: stats.tiktok?.views, label: "TikTok views" },
+    { count: podcast.totalStreams, label: "Podcast streams" },
+  ];
+  return "\n" + channels.filter(({ count }) => Number.isFinite(count))
+    .map(({ count, label }) => `        <li>${label}: ${count.toLocaleString("en-US")}</li>`).join("\n");
+}
+
+// Cumulative reach band, injected high on the homepage.
+function statsBandHtml(stats, podcastTotal = 0) {
+  if (!stats) return "";
+  const items = reachStats(stats, podcastTotal);
   return "\n      <div class=\"reach-grid\">\n" +
     items.map((i) => `        <div class="reach-item fade-up"><div class="reach-number">${i.n}</div><div class="reach-label">${i.l}</div></div>`).join("\n") +
     "\n      </div>";
@@ -1946,7 +1968,7 @@ function guestsDirectoryData(guests, guestReach) {
     try {
       if (guest.website) company = new URL(guest.website).hostname.replace(/^www\./, "");
     } catch {}
-    const nameParts = String(guest.name || "").trim().split(/\s+/).filter(Boolean);
+    const nameParts = String(guest.name || "").split(",", 1)[0].trim().split(/\s+/).filter(Boolean);
     const reach = guestReach[guest.slug] || {};
     const total = (reach.views || 0) + (reach.listens || 0);
     return {
@@ -1954,6 +1976,7 @@ function guestsDirectoryData(guests, guestReach) {
       first: nameParts[0] || "",
       last: nameParts.length > 1 ? nameParts[nameParts.length - 1] : "",
       role: guest.role || "",
+      bio: firstBioParagraph(guest.bio),
       company,
       photo: `/${guest.photo}`,
       href: guest.episodeSlug
@@ -1964,7 +1987,22 @@ function guestsDirectoryData(guests, guestReach) {
       quote: guest.quote || "",
     };
   });
-  return JSON.stringify(data).replace(/</g, "\\u003c");
+  return data;
+}
+
+function guestsDirectoryCardsHtml(guests) {
+  return `\n${guests.map((guest) => {
+    const data = ["first", "last", "company", "role"].map((key) => `data-${key}="${esc(guest[key])}"`).join(" ");
+    const tag = [guest.episode, guest.stat].filter(Boolean).join(" · ");
+    return `          <a class="guest-show-card" href="${esc(guest.href)}" ${data}>
+            <div class="guest-show-photo"><img src="${esc(guest.photo)}" alt="" loading="lazy" /></div>
+            <div class="guest-show-body">
+              <span class="guest-show-tag">${esc(tag)}</span>
+              <h2 class="guest-show-name">${esc(guest.name)}</h2>
+              ${guest.role ? `<p class="guest-show-role">${esc(guest.role)}</p>\n              ` : ""}${guest.bio ? `<p class="guest-show-bio">${esc(guest.bio)}</p>\n              ` : ""}${guest.quote ? `<p class="guest-show-quote">&ldquo;${esc(guest.quote)}&rdquo;</p>\n              ` : ""}<span class="guest-show-promo">Promo kit &rarr;</span>
+            </div>
+          </a>`;
+  }).join("\n")}`;
 }
 
 /* --------------------------------------------------- per-guest promo pages */
@@ -2531,13 +2569,17 @@ async function main() {
 
   const guestsPath = join(ROOT, "guests/index.html");
   let guestsHtml = readFileSync(guestsPath, "utf8");
-  guestsHtml = injectBetween(
-    guestsHtml,
-    "AUTO-GUESTS-DATA",
-    `<script id="pbn-guests" type="application/json">${guestsDirectoryData(guests, guestReach)}</script>`,
-  );
+  const directoryGuests = guestsDirectoryData(guests, guestReach);
+  guestsHtml = injectBetween(guestsHtml, "AUTO-GUESTS-CARDS", guestsDirectoryCardsHtml(directoryGuests));
+  guestsHtml = injectBetween(guestsHtml, "AUTO-GUESTS-SCHEMA", indexListSchema("Pale Blue Nexus guests", directoryGuests.map((guest) => ({
+    "@type": "Person",
+    name: guest.name,
+    image: `https://palebluenexus.com${guest.photo}`,
+    ...(guest.role ? { jobTitle: guest.role } : {}),
+    ...(guest.bio ? { description: guest.bio } : {}),
+  }))));
   writeFileSync(guestsPath, guestsHtml);
-  log("updated guests/index.html data");
+  log("updated guests/index.html cards and schema");
 
   const bookPath = join(ROOT, "book/index.html");
   let bookHtml = readFileSync(bookPath, "utf8");
@@ -2550,13 +2592,23 @@ async function main() {
   let partnerHtml = readFileSync(partnerPath, "utf8");
   if (stats) {
     const subs = esc(stats.youtube?.subscribersText || fmtViews(stats.youtube?.subscribers || 0));
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-HERO-SUBS", subs);
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-HERO-VIEWS", fmtViews(totalReach));
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-AUD-SUBS", subs);
-    partnerHtml = injectBetween(partnerHtml, "AUTO-PARTNER-AUD-VIEWS", fmtViews(totalReach));
+    const reach = fmtViews(totalReach);
+    for (const section of ["HERO", "AUD", "HISTORY", "TIMING"]) {
+      partnerHtml = injectBetween(partnerHtml, `AUTO-PARTNER-${section}-SUBS`, subs);
+      partnerHtml = injectBetween(partnerHtml, `AUTO-PARTNER-${section}-VIEWS`, reach);
+    }
   }
   writeFileSync(partnerPath, partnerHtml);
   log("updated partner/index.html audience stats");
+
+  if (stats) {
+    const mediaKitPath = join(ROOT, "media-kit/index.html");
+    let mediaKitHtml = readFileSync(mediaKitPath, "utf8");
+    mediaKitHtml = injectBetween(mediaKitHtml, "AUTO-MEDIA-KIT-REACH", mediaKitReachHtml(stats, Number(podcast.totalStreams) || 0));
+    mediaKitHtml = injectBetween(mediaKitHtml, "AUTO-MEDIA-KIT-CHANNELS", mediaKitChannelsHtml(stats, podcast));
+    writeFileSync(mediaKitPath, mediaKitHtml);
+    log("updated media-kit/index.html reach and channel stats");
+  }
 
   const episodeGuests = guests.filter((g) => g.status === "published" && g.episodeSlug && g.youtubeId && isPublicGuest(g));
   if (process.env.SUPADATA_API_KEY) {
@@ -2683,7 +2735,13 @@ async function main() {
   }
   const episodesIndexPath = join(ROOT, "episodes/index.html");
   let episodesIndexHtml = readFileSync(episodesIndexPath, "utf8");
-  episodesIndexHtml = injectBetween(episodesIndexHtml, "AUTO-EPISODES", episodeIndexCardsHtml(episodeGuests, items));
+  const indexEpisodes = [...episodeGuests].sort((a, b) => episodeNumber(b) - episodeNumber(a));
+  episodesIndexHtml = injectBetween(episodesIndexHtml, "AUTO-EPISODES", episodeIndexCardsHtml(indexEpisodes, items));
+  episodesIndexHtml = injectBetween(episodesIndexHtml, "AUTO-EPISODES-SCHEMA", indexListSchema("Pale Blue Nexus episodes", indexEpisodes.map((guest) => ({
+    "@type": "PodcastEpisode",
+    name: guest.episodeTitle || items.find((item) => item.id === guest.youtubeId)?.title || guest.name,
+    url: `https://palebluenexus.com/episodes/${guest.episodeSlug}/`,
+  }))));
   writeFileSync(episodesIndexPath, episodesIndexHtml);
   log(`updated ${episodeGuests.length} episode pages and episodes/index.html`);
 
