@@ -67,8 +67,16 @@
       <a href="/blog/">Blog</a>
       <a href="/book/">Be a Guest</a>
     </div>
+    <button type="button" class="nav-hamburger" aria-label="Menu" aria-controls="navMobile" aria-expanded="false" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="/episodes/">Episodes</a>
+  <a href="/blog/">Blog</a>
+  <a href="/book/">Be a Guest</a>
+</div>
 
 <div class="article-container">
   <main class="article-main">
@@ -135,5 +143,11 @@
     </nav>
   </aside>
 </div>
+<script>
+function toggleMenu(button) {
+  const isOpen = document.getElementById('navMobile').classList.toggle('open');
+  button.setAttribute('aria-expanded', isOpen);
+}
+</script>
 </body>
 </html>
