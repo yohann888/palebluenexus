@@ -24,16 +24,15 @@
     "topics": [
       "artificial intelligence",
       "space",
-      "physics",
       "emerging technology",
       "investing",
       "company building"
     ],
-    "editorial_frame": "Conversations with operators, founders, and investors working at the frontier of AI, space, physics, and emerging technology. The recurring reference point is Carl Sagan's pale blue dot: everything discussed happens here, on Earth, while the surrounding technology changes."
+    "editorial_frame": "Conversations with operators, founders, and investors working at the frontier of AI, space, and emerging technology. The recurring reference point is Carl Sagan's pale blue dot: everything discussed happens here, on Earth, while the surrounding technology changes."
   },
   "capabilities": {
-    "semantic_description": "Pale Blue Nexus is a long-form interview podcast hosted by Yohann Calpu. Each episode is a pre-recorded one-on-one conversation, typically 30 to 60 minutes, with a single guest who is an operator, founder, or investor working in artificial intelligence, space, physics, or emerging technology. Episodes are published as full-length video on YouTube, short-form clips on TikTok, and as audio on Apple Podcasts and Spotify. The show publishes on an irregular schedule. It is not daily and not a fixed weekly release. Each episode covers the guest's work, decisions, and views on technology and its effects on people.",
-    "audience_profile": "Operators, founders, investors, and technically curious listeners interested in AI, space, physics, and emerging technology.",
+    "semantic_description": "Pale Blue Nexus is a long-form interview podcast hosted by Yohann Calpu. Each episode is a pre-recorded one-on-one conversation, typically 30 to 60 minutes, with a single guest who is an operator, founder, or investor working in artificial intelligence, space, or emerging technology. Episodes are published as full-length video on YouTube, short-form clips on TikTok, and as audio on Apple Podcasts and Spotify. The show publishes on an irregular schedule. It is not daily and not a fixed weekly release. Each episode covers the guest's work, decisions, and views on technology and its effects on people.",
+    "audience_profile": "Operators, founders, investors, and technically curious listeners interested in AI, space, and emerging technology.",
     "current_metrics": {
       "youtube_subscribers_approx": 6240,
       "views_first_30_days": "250000+ across all channels",
