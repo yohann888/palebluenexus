@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:15:37.874Z",
+  "generatedAt": "2026-12-20T16:23:29.638Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -835,21 +835,6 @@
       "score": 2
     },
     {
-      "id": "7661486204130544914",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "Billions of pounds of food never even leave the field. Here's why, and what one organization is doing about it. 🌾",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7661486204130544914?_r=1&u_code=0&region=MD&mid=7661486243872918279&preview_pb=0&sharer_language=en&_d=f66bj0c00cdh7a&share_item_id=7661486204130544914&source=h5_t",
-      "thumb": "images/feed/tt-7661486204130544914.jpg",
-      "duration": "",
-      "publishedAt": "2026-07-12T03:59:25.000Z",
-      "views": 241,
-      "likes": 1,
-      "comments": 0,
-      "guestSlug": "eliza-blank",
-      "score": 2
-    },
-    {
       "id": "7630865073111797013",
       "platform": "tiktok",
       "type": "clip",
@@ -878,6 +863,21 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "score": 2
+    },
+    {
+      "id": "7661486204130544914",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "Billions of pounds of food never even leave the field. Here's why, and what one organization is doing about it. 🌾",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7661486204130544914?_r=1&u_code=0&region=MD&mid=7661486243872918279&preview_pb=0&sharer_language=en&_d=f66bj0c00cdh7a&share_item_id=7661486204130544914&source=h5_t",
+      "thumb": "images/feed/tt-7661486204130544914.jpg",
+      "duration": "",
+      "publishedAt": "2026-07-12T03:59:25.000Z",
+      "views": 241,
+      "likes": 1,
+      "comments": 0,
+      "guestSlug": "eliza-blank",
+      "score": 1
     },
     {
       "id": "7668393482377104661",
