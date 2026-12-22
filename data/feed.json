@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:51:03.902Z",
+  "generatedAt": "2026-12-22T04:27:51.687Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -34,7 +34,7 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "listens": 400,
-      "score": 85
+      "score": 84
     },
     {
       "id": "DS2-iheW6pI",
@@ -760,21 +760,6 @@
       "score": 2
     },
     {
-      "id": "7676675325195029761",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "he could've let everyone believe his team saved the day. he didn't 👀",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7676675325195029761?_r=1&u_code=0&region=US&mid=7676675513809259282&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7676675325195029761&source=h5_t",
-      "thumb": "images/feed/tt-7676675325195029761.jpg",
-      "duration": "",
-      "publishedAt": "2026-08-22T02:21:02.000Z",
-      "views": 183,
-      "likes": 0,
-      "comments": 0,
-      "guestSlug": null,
-      "score": 2
-    },
-    {
       "id": "7668138602328640785",
       "platform": "tiktok",
       "type": "clip",
@@ -863,6 +848,21 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "score": 2
+    },
+    {
+      "id": "7676675325195029761",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "he could've let everyone believe his team saved the day. he didn't 👀",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7676675325195029761?_r=1&u_code=0&region=US&mid=7676675513809259282&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7676675325195029761&source=h5_t",
+      "thumb": "images/feed/tt-7676675325195029761.jpg",
+      "duration": "",
+      "publishedAt": "2026-08-22T02:21:02.000Z",
+      "views": 183,
+      "likes": 0,
+      "comments": 0,
+      "guestSlug": null,
+      "score": 1
     },
     {
       "id": "7661486204130544914",
