@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:30:04.562Z",
+  "generatedAt": "2026-12-25T12:42:27.389Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -34,7 +34,7 @@
       "comments": 0,
       "guestSlug": "jim-rogers",
       "listens": 400,
-      "score": 84
+      "score": 83
     },
     {
       "id": "DS2-iheW6pI",
@@ -474,21 +474,6 @@
       "score": 3
     },
     {
-      "id": "7673210695676218642",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "The cloud already taught us this lesson and we skipped it",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7673210695676218642?_r=1&u_code=0&region=US&mid=7673210744309140232&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7673210695676218642&source=h5_t",
-      "thumb": "images/feed/tt-7673210695676218642.jpg",
-      "duration": "",
-      "publishedAt": "2026-08-12T18:16:24.000Z",
-      "views": 332,
-      "likes": 4,
-      "comments": 0,
-      "guestSlug": null,
-      "score": 3
-    },
-    {
       "id": "7639916325070048530",
       "platform": "tiktok",
       "type": "clip",
@@ -607,6 +592,21 @@
       "comments": 0,
       "guestSlug": "jack-couch",
       "score": 3
+    },
+    {
+      "id": "7673210695676218642",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "The cloud already taught us this lesson and we skipped it",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7673210695676218642?_r=1&u_code=0&region=US&mid=7673210744309140232&preview_pb=0&sharer_language=en&_d=f66h85fb0ke0b2&share_item_id=7673210695676218642&source=h5_t",
+      "thumb": "images/feed/tt-7673210695676218642.jpg",
+      "duration": "",
+      "publishedAt": "2026-08-12T18:16:24.000Z",
+      "views": 332,
+      "likes": 4,
+      "comments": 0,
+      "guestSlug": null,
+      "score": 2
     },
     {
       "id": "7665190322183425287",
