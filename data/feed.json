@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:59:56.554Z",
+  "generatedAt": "2027-01-01T22:56:41.928Z",
   "source": {
     "youtube": "@palebluenexus",
     "tiktok": "@palebluenexus"
@@ -958,21 +958,6 @@
       "score": 1
     },
     {
-      "id": "7662886131704368392",
-      "platform": "tiktok",
-      "type": "clip",
-      "title": "He left Harvard Med because the impact was too small. Then came the NASDAQ bell, the bankruptcies, and 60 companies of lessons. Full episode on YouTube, Spotify and Apple.",
-      "url": "https://www.tiktok.com/@palebluenexus/video/7662886131704368392?_r=1&u_code=0&region=MD&mid=7662886182304402194&preview_pb=0&sharer_language=en&_d=f66bj0c00cdh7a&share_item_id=7662886131704368392&source=h5_t",
-      "thumb": "images/feed/tt-7662886131704368392.jpg",
-      "duration": "",
-      "publishedAt": "2026-07-15T22:31:54.000Z",
-      "views": 85,
-      "likes": 0,
-      "comments": 0,
-      "guestSlug": "steve-gullans",
-      "score": 1
-    },
-    {
       "id": "7662223526576835847",
       "platform": "tiktok",
       "type": "clip",
@@ -1001,6 +986,21 @@
       "comments": 0,
       "guestSlug": "eliza-blank",
       "score": 1
+    },
+    {
+      "id": "7662886131704368392",
+      "platform": "tiktok",
+      "type": "clip",
+      "title": "He left Harvard Med because the impact was too small. Then came the NASDAQ bell, the bankruptcies, and 60 companies of lessons. Full episode on YouTube, Spotify and Apple.",
+      "url": "https://www.tiktok.com/@palebluenexus/video/7662886131704368392?_r=1&u_code=0&region=MD&mid=7662886182304402194&preview_pb=0&sharer_language=en&_d=f66bj0c00cdh7a&share_item_id=7662886131704368392&source=h5_t",
+      "thumb": "images/feed/tt-7662886131704368392.jpg",
+      "duration": "",
+      "publishedAt": "2026-07-15T22:31:54.000Z",
+      "views": 85,
+      "likes": 0,
+      "comments": 0,
+      "guestSlug": "steve-gullans",
+      "score": 0
     },
     {
       "id": "glDhnwRe96Q",
